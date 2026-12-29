@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZedMoney </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">ZedMoney</div>
+        
+    </header>
+
+    <main class="container">
+
+        <div class="welcome">
+            <h2>Hello, welcome!</h2>
+            <p>Manage your  wallet.</p>
+        </div>
+
+        <section class="balance">
+            <p> Wallet balance</p>
+            <h1 id="balance">ZMW 2,500.00</h1>
+            <p>Fictional training funds</p>
+        </section>
+
+<section class="services">
+
+    <button class="service" onclick="demoAction('Send Money')">
+        <span>📤</span>
+        Send Money
+    </button>
+
+    <button class="service" onclick="demoAction('Receive Money')">
+        <span>📥</span>
+        Receive Money
+    </button>
+
+    <button class="service" onclick="demoAction('Withdraw')">
+        <span>💵</span>
+        Withdraw
+    </button>
+
+    <button class="service" onclick="demoAction('Buy Airtime')">
+        <span>📱</span>
+        Buy Airtime
+    </button>
+
+    <button class="service" onclick="demoAction('Pay Bills')">
+        <span>🧾</span>
+        Pay Bills
+    </button>
+
+</section>
+
+
+
+<section id="serviceForm" class="transactions" hidden>
+
+    <h3 id="formTitle">Wallet Service</h3>
+
+    <form id="walletForm">
+
+        <label id="phoneLabel">Phone Number</label>
+
+        <input
+            type="tel"
+            id="servicePhone"
+            placeholder="Enter fictional phone number"
+        >
+
+        <label>Amount (ZMW)</label>
+
+        <input
+            type="number"
+            id="serviceAmount"
+            placeholder="Enter amount"
+            min="1"
+            step="0.01"
+            required
+        >
+
+        <button type="submit">Continue</button>
+
+    </form>
+
+    <p id="serviceResult"></p>
+
+</section>
+
+ <section id="sendForm" class="transactions" hidden>
+
+            <h3>Send Money</h3>
+
+            <form id="moneyForm">
+
+                <label> Recipient Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Enter fictional phone number"
+                    required
+                >
+
+                <label>Amount (ZMW)</label>
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter amount"
+                    min="1"
+                    step="0.01"
+                    required
+                >
+
+                <button type="submit">Continue</button>
+
+            </form>
+
+            <p id="result"></p>
+
+        </section>
+
+        
+
+<section class="transactions">
+
+    
+
+    </div>
+
+</section>
+<section class="transactions">
+
+    <h3>Transaction History</h3>
+
+    <div id="transactionList">
+        <p class="empty">No transactions yet.</p>
+    </div>
+
+</section>
+
+
+
+<section id="detailsSection" class="transactions" hidden>
+
+    <h3>Transaction Details</h3>
+
+    <div id="transactionDetails"></div>
+
+    <button onclick="closeDetails()">Close</button>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

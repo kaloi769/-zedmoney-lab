@@ -1,0 +1,243 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+/* HEADER */
+
+header {
+    background: #ffcc00;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.demo {
+    background: #222;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 480px;
+    margin: auto;
+    padding: 20px;
+}
+
+.welcome {
+    margin-bottom: 20px;
+}
+
+/* BALANCE */
+
+.balance {
+    background: #ffcc00;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.balance p {
+    margin: 0;
+}
+
+.balance h1 {
+    margin: 12px 0;
+    font-size: 30px;
+}
+
+/* SERVICES */
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.service {
+    background: white;
+    padding: 25px 10px;
+    text-align: center;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 1px solid #eee;
+}
+
+.service:hover {
+    background: #fff5cc;
+}
+
+.service span {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+/* TRANSACTIONS */
+
+.transactions {
+    background: white;
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.transactions input {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0 18px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.transactions button {
+    background: #ffcc00;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* NOTICE */
+
+.notice {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    margin-top: 25px;
+}
+/* TRANSACTION HISTORY */
+
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.transaction-details h4 {
+    margin: 0 0 5px;
+    font-size: 14px;
+}
+
+.transaction-details p {
+    margin: 0;
+    font-size: 12px;
+    color: #777;
+}
+
+.transaction-amount {
+    font-weight: bold;
+    color: #d32f2f;
+}
+
+.empty {
+    color: #888;
+    fo/* TRANSACTION MANAGEMENT */
+
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    gap: 10px;
+}
+
+.transaction-details h4 {
+    margin: 0 0 5px;
+    font-size: 14px;
+}
+
+.transaction-details p {
+    margin: 5px 0;
+    font-size: 12px;
+    color: #777;
+}
+
+.transaction-amount {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.sent {
+    color: #d32f2f;
+}
+
+.received {
+    color: #16803c;
+}
+
+.status {
+    font-size: 11px;
+    color: #16803c;
+    font-weight: bold;
+}
+
+.view-button {
+    background: #ffcc00;
+    padding: 7px 10px;
+    border-radius: 5px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+#detailsSection {
+    line-height: 1.8;
+}nt-size: 14px;
+}
+/* WALLET SERVICE FORM */
+
+#serviceForm {
+    background: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+#serviceForm label {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#serviceForm input {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+#serviceForm button {
+    margin-top: 15px;
+    width: 100%;
+    background: #ffcc00;
+    padding: 13px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#serviceResult {
+    font-size: 14px;
+    line-height: 1.5;
+}
